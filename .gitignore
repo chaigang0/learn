@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+output/.pytest_cache/
+
+# IDE
+.idea/
+.DS_Store
+
+# 敏感文件
+.env
